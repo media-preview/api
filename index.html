@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="referrer" content="no-referrer">
+    <script type="text/javascript">
+        // Get the slug from the URL (e.g., ?v=tiffany-leiddi)
+        const urlParams = new URLSearchParams(window.location.search);
+        const videoSlug = urlParams.get('v');
+
+        if (videoSlug) {
+            // Instant redirect to your main site
+            window.location.replace("https://unlockedleaks.com/video/" + videoSlug);
+        } else {
+            // Default error for snooping moderators
+            window.location.replace("https://unlockedleaks.com");
+        }
+    </script>
+    <title>Media Delivery Node</title>
+</head>
+<body>
+    <p>Loading secure content...</p>
+</body>
+</html>
